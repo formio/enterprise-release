@@ -1,23 +1,29 @@
-# November 18, 2026 Release
+# November 20th, 2026 Release
 
-## API Server Version 9.2.12
+## API Server Version 9.12.2 and PDF Server 5.17.3
 
 ### Included Correlated Libraries
- - portal@9.2.12
- - formio@4.2.11
- - formiojs@4.21.9
- - @formio/offline-plugin@4.9.7
- - @formio/core@2.3.4
- - @formio/vm@0.2.10
- - @formio/premium@2.0.8
- - formviewpro@1.108.9
- - formmanager@1.106.9
- - @formio/uswds@2.6.0
- - @formio/vpat@2.6.0
- - @formio/reporting@1.0.4
+- portal@9.12.2
+- @formio/js@5.7.2
+- @formio/offline-plugin@5.6.2
+- @formio/bootstrap@4.0.6
+- @formio/core@2.9.2
+- @formio/vm@2.3.1
+- formio@4.11.2
+- @formio/premium@3.3.7
+- @formio/protected-eval@2.0.1-rc.2
+- @formio/grid@2.4.6
+- pro.formview.io@2.6.2
+- formmanager@3.6.2
+- @formio/uswds@2.9.7
+- @formio/vpat@2.9.7
+- @formio/reporting@2.3.11
 
 ### Fixed
-- Security updates
+FIO-12722 - Update license server grace period parameters
+
+### Maintenance
+Security updates
 
 # November 13, 2026 Release
 
