@@ -1,3 +1,27 @@
+# December 4, 2026 Release
+
+## API Server Version 9.12.3
+
+### Included Correlated Libraries
+- portal@9.12.3
+- @formio/js@5.7.3
+- @formio/offline-plugin@5.6.3
+- @formio/bootstrap@4.0.6
+- @formio/core@2.9.3
+- @formio/vm@2.3.1
+- formio@4.12.0
+- @formio/premium@3.3.8
+- @formio/protected-eval@2.0.1-rc.2
+- @formio/grid@2.4.7
+- pro.formview.io@2.6.3
+- formmanager@3.6.3
+- @formio/uswds@2.9.8
+- @formio/vpat@2.9.8
+- @formio/reporting@2.3.12
+
+### Maintenance
+- Security updates
+
 # November 20th, 2026 Release
 
 ## API Server Version 9.12.2 and PDF Server 5.17.3
