@@ -1,3 +1,37 @@
+# December 18, 2026 Release
+
+## API Server Version 9.2.14
+
+### Included Correlated Libraries
+- portal@9.2.10
+- formiojs@4.21.10
+- formio@4.2.13
+- @formio/core@2.3.5
+- @formio/vm@0.2.13
+- @formio/premium@2.0.8
+- @formio/reporting@1.0.4
+
+### Fixed
+- FIO-10554 Fixed unexpected behavior when a custom validation, conditional, or calculation does not set its result variable
+- FIO-10588 Fixed an issue where logic using the result variable did not work properly on the server side
+
+# December 17, 2026 Release
+
+## API Server Version 9.2.13
+
+### Included Correlated Libraries
+- portal@9.2.10
+- formiojs@4.21.10
+- formio@4.2.12
+- @formio/core@2.3.4
+- @formio/vm@0.2.12
+- @formio/premium@2.0.8
+- @formio/reporting@1.0.4
+
+### Maintenance
+- Upgraded @formio/node-fetch-http-proxy to 1.2.0
+- Security updates
+
 # December 8, 2026 Release
 
 ## API Server Version 9.12.4
