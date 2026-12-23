@@ -1,5 +1,12 @@
 # December 22, 2026 Release
 
+## PDF Server Version 5.17.7
+
+### Maintenance
+- Security updates
+
+# December 22, 2026 Release
+
 ## API Server Version 9.12.5
 
 ### Included Correlated Libraries
@@ -54,6 +61,30 @@ FIO-13174 - Submission list filtered by a save-as-reference field returns correc
 
 ### Maintenance
 - Upgraded @formio/node-fetch-http-proxy to 1.2.0
+- Security updates
+
+# December 14, 2026 Release
+
+## PDF Server Version 5.17.6
+
+### Changed
+- Added the optional `PDF_DISABLE_CUSTOM_VIEWER` environment variable. When set to `true`, the PDF Server always uses the viewer configured by `FORMIO_VIEWER` and ignores any viewer specified by a request, form, or project. Defaults to `false`.
+
+### Maintenance
+- Security updates
+
+# December 11, 2026 Release
+
+## PDF Server Version 5.17.5
+
+### Maintenance
+- Security updates
+
+# December 10, 2026 Release
+
+## PDF Server Version 5.17.4
+
+### Maintenance
 - Security updates
 
 # December 8, 2026 Release
