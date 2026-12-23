@@ -1,3 +1,27 @@
+# December 22, 2026 Release
+
+## API Server Version 9.12.5
+
+### Included Correlated Libraries
+- portal@9.12.4
+- @formio/js@5.7.4
+- @formio/offline-plugin@5.6.4
+- @formio/bootstrap@4.0.6
+- @formio/core@2.9.4
+- @formio/vm@2.3.1
+- formio@4.12.2
+- @formio/premium@3.3.9
+- @formio/protected-eval@2.0.1-rc.2
+- @formio/grid@2.4.8
+- pro.formview.io@2.6.4
+- formmanager@3.6.4
+- @formio/uswds@2.9.9
+- @formio/vpat@2.9.9
+- @formio/reporting@2.3.13
+
+### Fixed
+FIO-13174 - Submission list filtered by a save-as-reference field returns correct records but wrong Content-Range header
+
 # December 18, 2026 Release
 
 ## API Server Version 9.2.14
